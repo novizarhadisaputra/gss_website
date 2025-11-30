@@ -20,7 +20,6 @@ class UserResource extends Resource
 {
     protected static ?string $model = User::class;
 
-    // protected static string? | $navigationIcon = 'heroicon-o-rectangle-stack';
     protected static string | BackedEnum | null $navigationIcon = 'heroicon-o-document-text';
 
     public static function form(Schema $form): Schema
