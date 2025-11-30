@@ -2,11 +2,10 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\LandingController;
 use Illuminate\Support\Facades\Artisan;
 
-Route::get('/', function () {
-    return view('landing');
-})->name('home');
+Route::get('/', LandingController::class)->name('home');
 
 Route::get('/fresh-install', function () {
     Artisan::call('migrate:fresh', ['--seed' => true, '--force' => true]);
