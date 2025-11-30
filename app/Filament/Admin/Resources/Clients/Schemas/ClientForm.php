@@ -2,9 +2,10 @@
 
 namespace App\Filament\Admin\Resources\Clients\Schemas;
 
-use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Textarea;
 use Filament\Schemas\Schema;
+use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\SpatieMediaLibraryFileUpload;
 
 class ClientForm
 {
@@ -12,6 +13,7 @@ class ClientForm
     {
         return $schema
             ->components([
+                SpatieMediaLibraryFileUpload::make('image'),
                 TextInput::make('email')
                     ->label('Email address')
                     ->email()

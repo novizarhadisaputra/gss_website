@@ -2,8 +2,9 @@
 
 namespace App\Filament\Admin\Resources\Clients\Schemas;
 
-use Filament\Infolists\Components\TextEntry;
 use Filament\Schemas\Schema;
+use Filament\Infolists\Components\TextEntry;
+use Filament\Infolists\Components\SpatieMediaLibraryImageEntry;
 
 class ClientInfolist
 {
@@ -11,6 +12,7 @@ class ClientInfolist
     {
         return $schema
             ->components([
+                SpatieMediaLibraryImageEntry::make('image'),
                 TextEntry::make('id')
                     ->label('ID'),
                 TextEntry::make('email')
