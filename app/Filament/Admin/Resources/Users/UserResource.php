@@ -1,12 +1,12 @@
 <?php
 
-namespace App\Filament\Resources\Users;
+namespace App\Filament\Admin\Resources\Users;
 
-use App\Filament\Resources\Users\Pages;
-use App\Filament\Resources\Users\RelationManagers;
+use App\Filament\Admin\Resources\Users\Pages;
+use App\Filament\Admin\Resources\Users\RelationManagers;
 use App\Models\User;
-use App\Filament\Resources\Users\Schemas\UserForm;
-use App\Filament\Resources\Users\Tables\UserTable;
+use App\Filament\Admin\Resources\Users\Schemas\UserForm;
+use App\Filament\Admin\Resources\Users\Tables\UserTable;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables\Table;
