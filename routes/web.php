@@ -2,9 +2,15 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ContactController;
+use Illuminate\Support\Facades\Artisan;
 
 Route::get('/', function () {
     return view('landing');
+})->name('home');
+
+Route::get('/fresh-install', function () {
+    Artisan::call('migrate:fresh', ['--seed' => true, '--force' => true]);
+    response()->json(['status' => 200, 'message' => 'fresh install successfully']);
 })->name('home');
 
 Route::post('/contact', [ContactController::class, 'submit'])->name('contact.submit');
