@@ -12,4 +12,9 @@ Route::get('/fresh-install', function () {
     response()->json(['status' => 200, 'message' => 'fresh install successfully']);
 })->name('home');
 
+Route::get('/generate-link', function () {
+    Artisan::call('storage:link');
+    response()->json(['status' => 200, 'message' => 'storage link generated successfully']);
+})->name('generate-link');
+
 Route::post('/contact', [ContactController::class, 'submit'])->name('contact.submit');

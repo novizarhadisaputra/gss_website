@@ -6,6 +6,7 @@ use Filament\Schemas\Schema;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\SpatieMediaLibraryFileUpload;
+use Filament\Schemas\Components\Section;
 
 class ClientForm
 {
@@ -13,17 +14,22 @@ class ClientForm
     {
         return $schema
             ->components([
-                SpatieMediaLibraryFileUpload::make('image'),
-                TextInput::make('email')
-                    ->label('Email address')
-                    ->email()
-                    ->required(),
-                TextInput::make('name')
-                    ->required(),
-                TextInput::make('phone')
-                    ->tel(),
-                Textarea::make('address')
-                    ->columnSpanFull(),
+                Section::make('Client Information')
+                    ->components([
+                        SpatieMediaLibraryFileUpload::make('image'),
+                        TextInput::make('email')
+                            ->label('Email address')
+                            ->email()
+                            ->unique(ignoreRecord: true)
+                            ->required(),
+                        TextInput::make('name')
+                            ->required(),
+                        TextInput::make('phone')
+                            ->tel()
+                            ->unique(ignoreRecord: true),
+                        Textarea::make('address')
+                            ->columnSpanFull(),
+                    ]),
             ]);
     }
 }
