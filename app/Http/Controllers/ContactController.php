@@ -15,7 +15,7 @@ class ContactController extends Controller
     {
         $validatedData = $request->validated();
 
-        Mail::to('support@gsssolution.com')->send(new ContactFormMail($validatedData));
+        Mail::to('febry.saputra@gss-solution.com')->send(new ContactFormMail($validatedData));
 
         return redirect()->back()->with('success', 'Your message has been sent successfully!');
     }
