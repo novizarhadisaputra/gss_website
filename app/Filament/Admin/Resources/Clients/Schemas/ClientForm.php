@@ -16,7 +16,7 @@ class ClientForm
             ->components([
                 Section::make('Client Information')
                     ->components([
-                        SpatieMediaLibraryFileUpload::make('image'),
+                        SpatieMediaLibraryFileUpload::make('logo'),
                         TextInput::make('email')
                             ->label('Email address')
                             ->email()

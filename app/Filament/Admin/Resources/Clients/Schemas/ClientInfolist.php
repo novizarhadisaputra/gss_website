@@ -12,7 +12,7 @@ class ClientInfolist
     {
         return $schema
             ->components([
-                SpatieMediaLibraryImageEntry::make('image'),
+                SpatieMediaLibraryImageEntry::make('logo'),
                 TextEntry::make('id')
                     ->label('ID'),
                 TextEntry::make('email')
