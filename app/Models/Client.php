@@ -17,4 +17,9 @@ class Client extends Model implements HasMedia
         'phone',
         'address',
     ];
+
+    public function getLogoUrlAttribute(): string
+    {
+        return $this->getFirstMediaUrl('logo') ?: asset('assets/clients/client-1.svg');
+    }
 }

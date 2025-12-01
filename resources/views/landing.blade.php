@@ -275,7 +275,7 @@
                         @foreach ($clients as $client)
                             <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
                                 data-animation="animate__zoomIn" data-animation-delay="{{ $loop->index * 200 }}">
-                                <img src="{{ $client->getFirstMediaUrl('logo') }}" alt="{{ $client->name }} Logo"
+                                <img src="{{ $client->logo_url }}" alt="{{ $client->name }} Logo"
                                     class="h-12">
                             </div>
                         @endforeach
