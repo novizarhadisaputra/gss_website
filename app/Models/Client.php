@@ -10,4 +10,11 @@ use Spatie\MediaLibrary\InteractsWithMedia;
 class Client extends Model implements HasMedia
 {
     use HasUuids, InteractsWithMedia;
+
+    protected $fillable = [
+        'name',
+        'email',
+        'phone',
+        'address',
+    ];
 }
