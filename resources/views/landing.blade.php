@@ -272,22 +272,13 @@
                         enterprises.
                     </p>
                     <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
-                        <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
-                            data-animation="animate__zoomIn">
-                            <img src="{{ asset('assets/clients/client-1.svg') }}" alt="Client 1 Logo" class="h-12">
-                        </div>
-                        <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
-                            data-animation="animate__zoomIn" data-animation-delay="200">
-                            <img src="{{ asset('assets/clients/client-2.svg') }}" alt="Client 2 Logo" class="h-12">
-                        </div>
-                        <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
-                            data-animation="animate__zoomIn" data-animation-delay="400">
-                            <img src="{{ asset('assets/clients/client-3.svg') }}" alt="Client 3 Logo" class="h-12">
-                        </div>
-                        <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
-                            data-animation="animate__zoomIn" data-animation-delay="600">
-                            <img src="{{ asset('assets/clients/client-4.svg') }}" alt="Client 4 Logo" class="h-12">
-                        </div>
+                        @foreach ($clients as $client)
+                            <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
+                                data-animation="animate__zoomIn" data-animation-delay="{{ $loop->index * 200 }}">
+                                <img src="{{ $client->getFirstMediaUrl('logo') }}" alt="{{ $client->name }} Logo"
+                                    class="h-12">
+                            </div>
+                        @endforeach
                     </div>
                 </div>
             </section>
