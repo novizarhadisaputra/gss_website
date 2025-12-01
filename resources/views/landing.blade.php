@@ -192,17 +192,15 @@
                                 power your
                                 applications and data.</p>
                         </div>
-                        <!-- Service Card 2: Cybersecurity -->
+                        <!-- Service Card 2: IT Procurement -->
                         <div class="p-8 bg-white rounded-lg shadow-md card animate-on-scroll dark:bg-gray-900"
                             data-animation="animate__fadeInUp" data-animation-delay="200">
                             <div
                                 class="flex justify-center items-center mx-auto mb-4 w-16 h-16 bg-blue-100 rounded-full dark:bg-blue-900">
-                                <x-lucide-shield class="w-8 h-8 text-blue-500 dark:text-blue-400" />
+                                <x-lucide-shopping-cart class="w-8 h-8 text-blue-500 dark:text-blue-400" />
                             </div>
-                            <h4 class="mb-2 text-2xl font-semibold dark:text-white">Cybersecurity</h4>
-                            <p class="text-gray-600 dark:text-gray-400">Protecting your digital assets with advanced
-                                threat detection and
-                                prevention services.</p>
+                            <h4 class="mb-2 text-2xl font-semibold dark:text-white">IT Procurement</h4>
+                            <p class="text-gray-600 dark:text-gray-400">Streamlining the acquisition of IT assets, from hardware to software, ensuring optimal value and compliance.</p>
                         </div>
                         <!-- Service Card 3: Data Analytics -->
                         <div class="p-8 bg-white rounded-lg shadow-md card animate-on-scroll dark:bg-gray-900"
@@ -297,8 +295,7 @@
                         </div>
                         <div>
                             <h4 class="text-xl font-semibold dark:text-white">Our Office</h4>
-                            <p class="text-gray-600 dark:text-gray-400">Jln. H. Dahlan. Mampang Prapatan. Jakarta
-                                Selatan. Indonesia</p>
+                            <p class="text-gray-600 dark:text-gray-400">Jln Mampang Prapatan Raya, Mampang Prapatan, South Jakarta 12790</p>
                         </div>
                     </div>
                     <div class="flex items-start mb-6">
