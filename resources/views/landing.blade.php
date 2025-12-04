@@ -17,7 +17,7 @@
     <meta property="og:title" content="GSS Solution - Your Trusted Partner in IT Solutions">
     <meta property="og:description"
         content="Empowering businesses in Indonesia with innovative IT solutions, from cloud services to custom software development.">
-    <meta property="og:image" content="{{ asset('assets/hero-background.png') }}">
+    <meta property="og:image" content="{{ asset('assets/logo.png') }}">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
@@ -25,7 +25,7 @@
     <meta property="twitter:title" content="GSS Solution - Your Trusted Partner in IT Solutions">
     <meta property="twitter:description"
         content="Empowering businesses in Indonesia with innovative IT solutions, from cloud services to custom software development.">
-    <meta property="twitter:image" content="{{ asset('assets/hero-background.png') }}">
+    <meta property="twitter:image" content="{{ asset('assets/logo.png') }}">
     <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
     <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
     @vite('resources/css/app.css')
@@ -217,7 +217,8 @@
                                 <x-lucide-shopping-cart class="w-8 h-8 text-blue-500 dark:text-blue-400" />
                             </div>
                             <h4 class="mb-2 text-2xl font-semibold dark:text-white">IT Procurement</h4>
-                            <p class="text-gray-600 dark:text-gray-400">Streamlining the acquisition of IT assets, from hardware to software, ensuring optimal value and compliance.</p>
+                            <p class="text-gray-600 dark:text-gray-400">Streamlining the acquisition of IT assets, from
+                                hardware to software, ensuring optimal value and compliance.</p>
                         </div>
                         <!-- Service Card 3: Data Analytics -->
                         <div class="p-8 bg-white rounded-lg shadow-md card animate-on-scroll dark:bg-gray-900"
@@ -290,8 +291,7 @@
                         @foreach ($clients as $client)
                             <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
                                 data-animation="animate__zoomIn" data-animation-delay="{{ $loop->index * 200 }}">
-                                <img src="{{ $client->logo_url }}" alt="{{ $client->name }} Logo"
-                                    class="h-12">
+                                <img src="{{ $client->logo_url }}" alt="{{ $client->name }} Logo" class="h-12">
                             </div>
                         @endforeach
                     </div>
@@ -306,29 +306,30 @@
                         Fill out the form below or use our contact details to reach us directly. We're here to help
                         build your next solution.
                     </p>
-                    <div class="flex items-start mb-6">
-                        <div class="flex justify-center items-center mr-4 w-12 h-12 bg-blue-100 rounded-full">
+                    <div class="flex flex-row gap-x-4 items-start mb-6 w-full">
+                        <div class="flex justify-center items-center p-3 bg-blue-100 rounded-full">
                             <x-lucide-map-pin class="w-6 h-6 text-blue-500" />
                         </div>
-                        <div>
+                        <div class="flex-auto">
                             <h4 class="text-xl font-semibold dark:text-white">Our Office</h4>
-                            <p class="text-gray-600 dark:text-gray-400">Jalan Mampang Prapatan Raya, South Jakarta 12790 DKI Jakarta</p>
+                            <p class="text-gray-600 dark:text-gray-400">Jalan Mampang Prapatan Raya, South Jakarta
+                                12790 DKI Jakarta</p>
                         </div>
                     </div>
-                    <div class="flex items-start mb-6">
-                        <div class="flex justify-center items-center mr-4 w-12 h-12 bg-blue-100 rounded-full">
+                    <div class="flex flex-row gap-x-4 items-start mb-6 w-full">
+                        <div class="flex justify-center items-center p-3 bg-blue-100 rounded-full">
                             <x-lucide-phone class="w-6 h-6 text-blue-500" />
                         </div>
-                        <div>
+                        <div class="flex-auto">
                             <h4 class="text-xl font-semibold dark:text-white">Phone</h4>
                             <p class="text-gray-600 dark:text-gray-400">+62 813-8500-0701</p>
                         </div>
                     </div>
-                    <div class="flex items-start">
-                        <div class="flex justify-center items-center mr-4 w-12 h-12 bg-blue-100 rounded-full">
+                    <div class="flex flex-row gap-x-4 items-start w-full">
+                        <div class="flex justify-center items-center p-3 bg-blue-100 rounded-full">
                             <x-lucide-mail class="w-6 h-6 text-blue-500" />
                         </div>
-                        <div>
+                        <div class="flex-auto">
                             <h4 class="text-xl font-semibold dark:text-white">Email</h4>
                             <p class="text-gray-600 dark:text-gray-400">cs@gss-solution.com</p>
                         </div>
