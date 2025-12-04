@@ -6,9 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GSS Solution Landing Page</title>
     <meta name="description"
-        content="Global Software Solutions (GSS) is a leading provider of innovative technology solutions.">
-    <meta name="keywords" content="GSS, Global Software Solutions, IT Solutions, Technology, Software Development">
+        content="GSS Solution provides expert IT solutions in Indonesia, specializing in IT consulting, cloud solutions, data analytics, managed IT services, and IT procurement.">
+    <meta name="keywords"
+        content="GSS, GSS Solution, Global Software Solutions, IT Solutions Indonesia, IT Consulting, Cloud Solutions, Data Analytics, Managed IT Services, IT Procurement, Software Development Jakarta">
     <meta name="author" content="GSS Solution">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gss-solution.com/">
+    <meta property="og:title" content="GSS Solution - Your Trusted Partner in IT Solutions">
+    <meta property="og:description"
+        content="Empowering businesses in Indonesia with innovative IT solutions, from cloud services to custom software development.">
+    <meta property="og:image" content="{{ asset('assets/hero-background.png') }}">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gss-solution.com/">
+    <meta property="twitter:title" content="GSS Solution - Your Trusted Partner in IT Solutions">
+    <meta property="twitter:description"
+        content="Empowering businesses in Indonesia with innovative IT solutions, from cloud services to custom software development.">
+    <meta property="twitter:image" content="{{ asset('assets/hero-background.png') }}">
     <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
     <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
     @vite('resources/css/app.css')
@@ -295,7 +312,7 @@
                         </div>
                         <div>
                             <h4 class="text-xl font-semibold dark:text-white">Our Office</h4>
-                            <p class="text-gray-600 dark:text-gray-400">Jln Mampang Prapatan Raya, Mampang Prapatan, South Jakarta 12790</p>
+                            <p class="text-gray-600 dark:text-gray-400">Jalan Mampang Prapatan Raya, South Jakarta 12790 DKI Jakarta</p>
                         </div>
                     </div>
                     <div class="flex items-start mb-6">
