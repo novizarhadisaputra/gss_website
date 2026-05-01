@@ -26,8 +26,21 @@
     <meta property="twitter:description"
         content="Empowering businesses in Indonesia with innovative IT solutions, from cloud services to custom software development.">
     <meta property="twitter:image" content="{{ asset('assets/logo.png') }}">
-    <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
-    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(23, 37, 84, 0.9) 100%);
+        }
+        .glass-header {
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
     @vite('resources/css/app.css')
 </head>
 
@@ -37,8 +50,9 @@
         <header id="main-header" class="sticky top-0 z-50 text-white transition-colors duration-300">
             <div class="container flex justify-between items-center p-4 mx-auto">
                 <div id="logo">
-                    <a href="/">
+                    <a href="/" class="flex items-center gap-2">
                         <img src="{{ asset('assets/logo.png') }}" alt="GSS Logo" class="h-10">
+                        <span class="text-xl font-bold tracking-tight text-white dark:text-white">GSS <span class="text-blue-400">Solution</span></span>
                     </a>
                 </div>
                 <nav class="hidden items-center space-x-4 md:flex">
@@ -80,10 +94,12 @@
             <section id="home" class="h-screen text-white bg-center bg-cover hero"
                 style="background-image: linear-gradient(to right, rgba(37, 99, 235, 0.8), rgba(23, 37, 84, 0.8)), url('{{ asset('assets/hero-background.png') }}');">
                 <div class="container flex flex-col justify-center items-center px-4 mx-auto h-full text-center">
-                    <h1 class="mb-4 text-4xl font-extrabold md:text-5xl animate-fade-in-down">Empowering Your Business
-                        with Innovative Solutions</h1>
-                    <p class="mb-8 text-lg md:text-xl animate-fade-in-up">We provide the best services for your
-                        company's growth.</p>
+                    <h1 class="mb-4 text-4xl font-extrabold md:text-6xl animate-fade-in-down tracking-tight">
+                        Empowering Your Business <br class="hidden md:block"> with <span class="text-blue-400">Innovative Solutions</span>
+                    </h1>
+                    <p class="mb-8 text-lg md:text-2xl text-blue-100 animate-fade-in-up max-w-2xl">
+                        Your trusted partner in digital transformation, providing optimal IT services for sustainable company growth.
+                    </p>
                     <div class="animate-fade-in">
                         <a href="#"
                             class="px-6 py-3 mr-4 font-bold text-white bg-blue-600 rounded-lg hover:bg-blue-700">Get
@@ -98,16 +114,16 @@
             <section id="about" class="py-16 bg-gray-50 md:py-20 about-us dark:bg-gray-800">
                 <div class="container grid grid-cols-1 gap-12 items-center px-4 mx-auto md:grid-cols-2">
                     <div class="about-content animate-on-scroll" data-animation="animate__fadeInLeft">
-                        <h2 class="mb-4 text-3xl font-bold md:text-4xl dark:text-white">About GSS</h2>
-                        <p class="mb-6 text-gray-600 dark:text-gray-400">
-                            Global Software Solutions (GSS) is a leading provider of innovative technology solutions.
-                            Our mission is to empower businesses with the tools they need to succeed in a rapidly
-                            evolving digital landscape.
+                        <h2 class="mb-4 text-3xl font-bold md:text-4xl dark:text-white">About GSS Solution</h2>
+                        <p class="mb-6 text-gray-600 dark:text-gray-400 leading-relaxed">
+                            <strong>GSS Solution</strong> (PT. Gledek Sukses Sejahtera) is a leading provider of innovative technology solutions in Indonesia. 
+                            Our mission is to empower businesses with the tools they need to succeed in a rapidly evolving digital landscape, 
+                            built from the ground up with excellence.
                         </p>
-                        <p class="text-gray-600 dark:text-gray-400">
-                            Founded in 2010, we have consistently delivered high-quality software products and services
-                            to a diverse clientele, ranging from startups to Fortune 500 companies. Our team of experts
-                            is dedicated to excellence and customer satisfaction.
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                            Since our inception, we have consistently delivered high-quality software products and managed IT services 
+                            to a diverse clientele, ranging from local startups to national enterprises. Our team of experts 
+                            is dedicated to providing optimal results and ensuring customer satisfaction.
                         </p>
                     </div>
                     <div class="grid grid-cols-2 gap-8 text-center about-stats animate-on-scroll"
@@ -291,7 +307,12 @@
                         @foreach ($clients as $client)
                             <div class="flex justify-center items-center p-4 bg-gray-100 rounded-lg animate-on-scroll dark:bg-gray-700"
                                 data-animation="animate__zoomIn" data-animation-delay="{{ $loop->index * 200 }}">
-                                <img src="{{ $client->logo_url }}" alt="{{ $client->name }} Logo" class="h-12">
+                                <div class="flex flex-col items-center">
+                                    <img src="{{ $client->logo_url }}" alt="{{ $client->name }} Logo" class="h-12 mb-3 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                                    <span class="text-[10px] font-bold text-gray-500 dark:text-gray-400 text-center uppercase tracking-widest leading-tight">
+                                        {{ $client->name }}
+                                    </span>
+                                </div>
                             </div>
                         @endforeach
                     </div>
@@ -389,9 +410,12 @@
         <footer class="py-12 text-white bg-gray-800 dark:bg-black">
             <div class="container grid grid-cols-1 gap-8 px-4 mx-auto md:grid-cols-4">
                 <div class="footer-about">
-                    <h3 class="mb-4 text-2xl font-bold">GSS Solution</h3>
+                    <h3 class="mb-4 text-2xl font-bold text-white">GSS Solution</h3>
+                    <p class="mb-2 text-gray-400">
+                        <strong>PT. Gledek Sukses Sejahtera</strong>
+                    </p>
                     <p class="text-gray-400">
-                        Your trusted partner in IT consulting and technology solutions, driving innovation and growth.
+                        Your trusted partner in IT consulting and technology solutions, driving innovation and growth through optimal digital transformation.
                     </p>
                     <div class="flex mt-4 space-x-4">
                         <a href="#" class="text-gray-400 hover:text-white">

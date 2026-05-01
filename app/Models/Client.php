@@ -20,6 +20,10 @@ class Client extends Model implements HasMedia
 
     public function getLogoUrlAttribute(): string
     {
-        return $this->getFirstMediaUrl('logo') ?: asset('assets/clients/client-1.svg');
+        if ($this->hasMedia('logo')) {
+            return $this->getFirstMediaUrl('logo');
+        }
+
+        return asset('assets/clients/default-client.svg');
     }
 }
